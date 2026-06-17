@@ -1,0 +1,12 @@
+data/raw/*
+data/processed/*
+outputs/*
+runs/*
+*.pt
+*.avi
+*.mp4
+*.zip
+*.torrent
+__pycache__/
+.DS_Store
+.venv/
